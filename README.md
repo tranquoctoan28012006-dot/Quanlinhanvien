@@ -15,11 +15,19 @@
    - Nhóm **Tổ chức & Chấm công**: Phòng ban, Chức vụ, Chấm công (Do **Nguyễn Hữu Sơn** làm).
    - Nhóm **Lương & Báo cáo**: Bảng lương, Thưởng / Phạt, Thống kê tổng quan (Do **Phạm Anh Tiến** làm).
 2. Phần cấu trúc thư mục và tệp mã nguồn:
-   - `Models.cs`: Định nghĩa 6 lớp đối tượng dữ liệu (`PhongBan`, `ChucVu`, `NhanVien`, `ChamCong`, `ThuongPhat`, `KetQuaLuong`).
-   - `DuLieu.cs`: Lưu trữ và khởi tạo sẵn dữ liệu mẫu (4 phòng ban, 4 chức vụ, 8 nhân viên, dữ liệu chấm công tháng hiện tại và thưởng/phạt) cùng các hàm xử lý nghiệp vụ và tính lương.
-   - `GiaoDien.cs` & `MainForm.cs`: Chứa các thành phần giao diện dùng chung, định dạng tiền tệ (`vi-VN`), tìm kiếm không dấu và cửa sổ điều hướng chính.
-   - Thư mục `Modules/`: Chứa mã nguồn chi tiết của 3 phân hệ (`NhanVienModule.cs`, `ToChucChamCongModule.cs`, `LuongBaoCaoModule.cs`).
-   - `Program.cs` & `QuanLyNhanVien.csproj`: Điểm khởi chạy chương trình (.NET Framework 4.8, sử dụng thư viện `System.Windows.Forms.DataVisualization`).
+   Mô tả các thư mục và tệp chính
+**BLL**: Xử lý nghiệp vụ, quản lý dữ liệu mẫu và tính lương.
+**DA**L: Đọc, ghi và lưu trữ dữ liệu XML.
+**DTO**: Định nghĩa 6 lớp dữ liệu: Phòng ban, Chức vụ, Nhân viên, Chấm công, Thưởng phạt và Kết quả lương.
+**GUI**: Xây dựng giao diện và điều hướng chương trình.
+**NhanVienModule.cs**: Quản lý nhân viên.
+**ToChucChamCongModule.cs**: Quản lý phòng ban, chức vụ và chấm công.
+**LuongBaoCaoModule.cs**: Tính lương và báo cáo.
+**Data**: Lưu trữ dữ liệu hệ thống bằng tệp XML.
+**Program.cs**: Điểm khởi chạy chương trình.
+**App.config**: Cấu hình ứng dụng.
+**QuanLyNhanVien.csproj**: Cấu hình dự án và thư viện sử dụng.
+**QuanLyNhanVien.sln**: Tệp giải pháp mở dự án bằng Visual Studio.
 3. Phần kết luận
 
 # Phần 2: Hướng dẫn chạy và ảnh giao diện
