@@ -1,0 +1,655 @@
+<?xml version='1.0' encoding='utf-8'?>
+<QuanLyNhanVien>
+  <PhongBans>
+    <PhongBan>
+      <Ma>PB01</Ma>
+      <Ten>Công nghệ thông tin</Ten>
+      <MoTa>Phát triển và vận hành hệ thống</MoTa>
+    </PhongBan>
+    <PhongBan>
+      <Ma>PB02</Ma>
+      <Ten>Nhân sự</Ten>
+      <MoTa>Tuyển dụng, đào tạo, chính sách</MoTa>
+    </PhongBan>
+    <PhongBan>
+      <Ma>PB03</Ma>
+      <Ten>Kế toán</Ten>
+      <MoTa>Tài chính, kế toán, thuế</MoTa>
+    </PhongBan>
+    <PhongBan>
+      <Ma>PB04</Ma>
+      <Ten>Kinh doanh</Ten>
+      <MoTa>Bán hàng và chăm sóc khách hàng</MoTa>
+    </PhongBan>
+  </PhongBans>
+  <ChucVus>
+    <ChucVu>
+      <Ma>CV01</Ma>
+      <Ten>Nhân viên</Ten>
+      <PhuCap>0</PhuCap>
+    </ChucVu>
+    <ChucVu>
+      <Ma>CV02</Ma>
+      <Ten>Trưởng nhóm</Ten>
+      <PhuCap>2000000</PhuCap>
+    </ChucVu>
+    <ChucVu>
+      <Ma>CV03</Ma>
+      <Ten>Trưởng phòng</Ten>
+      <PhuCap>5000000</PhuCap>
+    </ChucVu>
+    <ChucVu>
+      <Ma>CV04</Ma>
+      <Ten>Giám đốc</Ten>
+      <PhuCap>10000000</PhuCap>
+    </ChucVu>
+  </ChucVus>
+  <NhanViens>
+    <NhanVien>
+      <Ma>NV001</Ma>
+      <HoTen>Nguyễn Văn An</HoTen>
+      <NgaySinh>1990-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nam</GioiTinh>
+      <SoDienThoai>0901234567</SoDienThoai>
+      <Email>nv001@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB01</MaPhongBan>
+      <MaChucVu>CV03</MaChucVu>
+      <LuongCoBan>25000000</LuongCoBan>
+      <NgayVaoLam>2018-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV002</Ma>
+      <HoTen>Trần Thị Bình</HoTen>
+      <NgaySinh>1993-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nữ</GioiTinh>
+      <SoDienThoai>0912345678</SoDienThoai>
+      <Email>nv002@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB02</MaPhongBan>
+      <MaChucVu>CV03</MaChucVu>
+      <LuongCoBan>20000000</LuongCoBan>
+      <NgayVaoLam>2019-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV003</Ma>
+      <HoTen>Lê Hoàng Cường</HoTen>
+      <NgaySinh>1995-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nam</GioiTinh>
+      <SoDienThoai>0923456789</SoDienThoai>
+      <Email>nv003@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB01</MaPhongBan>
+      <MaChucVu>CV02</MaChucVu>
+      <LuongCoBan>18000000</LuongCoBan>
+      <NgayVaoLam>2020-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV004</Ma>
+      <HoTen>Phạm Minh Dũng</HoTen>
+      <NgaySinh>1998-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nam</GioiTinh>
+      <SoDienThoai>0934567890</SoDienThoai>
+      <Email>nv004@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB01</MaPhongBan>
+      <MaChucVu>CV01</MaChucVu>
+      <LuongCoBan>12000000</LuongCoBan>
+      <NgayVaoLam>2022-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV005</Ma>
+      <HoTen>Võ Thu Hà</HoTen>
+      <NgaySinh>1996-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nữ</GioiTinh>
+      <SoDienThoai>0945678901</SoDienThoai>
+      <Email>nv005@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB03</MaPhongBan>
+      <MaChucVu>CV02</MaChucVu>
+      <LuongCoBan>15000000</LuongCoBan>
+      <NgayVaoLam>2021-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV006</Ma>
+      <HoTen>Đặng Quốc Huy</HoTen>
+      <NgaySinh>1999-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nam</GioiTinh>
+      <SoDienThoai>0956789012</SoDienThoai>
+      <Email>nv006@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB04</MaPhongBan>
+      <MaChucVu>CV01</MaChucVu>
+      <LuongCoBan>10000000</LuongCoBan>
+      <NgayVaoLam>2023-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV007</Ma>
+      <HoTen>Bùi Ngọc Lan</HoTen>
+      <NgaySinh>1997-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nữ</GioiTinh>
+      <SoDienThoai>0967890123</SoDienThoai>
+      <Email>nv007@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB04</MaPhongBan>
+      <MaChucVu>CV02</MaChucVu>
+      <LuongCoBan>14000000</LuongCoBan>
+      <NgayVaoLam>2021-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+    <NhanVien>
+      <Ma>NV008</Ma>
+      <HoTen>Hoàng Thanh Mai</HoTen>
+      <NgaySinh>2000-06-15T00:00:00</NgaySinh>
+      <GioiTinh>Nữ</GioiTinh>
+      <SoDienThoai>0978901234</SoDienThoai>
+      <Email>nv008@congty.vn</Email>
+      <DiaChi>Hà Nội</DiaChi>
+      <MaPhongBan>PB02</MaPhongBan>
+      <MaChucVu>CV01</MaChucVu>
+      <LuongCoBan>9000000</LuongCoBan>
+      <NgayVaoLam>2024-03-01T00:00:00</NgayVaoLam>
+    </NhanVien>
+  </NhanViens>
+  <ChamCongs>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV001</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV002</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV003</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV004</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Nghỉ phép</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV005</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Nghỉ không phép</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV006</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi muộn</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Nghỉ không phép</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV007</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-01T00:00:00</Ngay>
+      <TrangThai>Nghỉ phép</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-02T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-03T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-04T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-05T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-07T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-08T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-09T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-10T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-11T00:00:00</Ngay>
+      <TrangThai>Nghỉ không phép</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-12T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+    <ChamCong>
+      <MaNV>NV008</MaNV>
+      <Ngay>2026-12-14T00:00:00</Ngay>
+      <TrangThai>Đi làm</TrangThai>
+    </ChamCong>
+  </ChamCongs>
+  <ThuongPhats>
+    <ThuongPhat>
+      <Id>1</Id>
+      <MaNV>NV003</MaNV>
+      <Thang>12</Thang>
+      <Nam>2026</Nam>
+      <Loai>Thưởng</Loai>
+      <SoTien>1000000</SoTien>
+      <LyDo>Hoàn thành dự án sớm</LyDo>
+    </ThuongPhat>
+    <ThuongPhat>
+      <Id>2</Id>
+      <MaNV>NV006</MaNV>
+      <Thang>12</Thang>
+      <Nam>2026</Nam>
+      <Loai>Phạt</Loai>
+      <SoTien>200000</SoTien>
+      <LyDo>Đi muộn nhiều lần</LyDo>
+    </ThuongPhat>
+  </ThuongPhats>
+</QuanLyNhanVien>
