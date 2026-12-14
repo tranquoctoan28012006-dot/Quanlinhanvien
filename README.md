@@ -28,7 +28,7 @@
 **App.config**: Cấu hình ứng dụng.
 **QuanLyNhanVien.csproj**: Cấu hình dự án và thư viện sử dụng.
 **QuanLyNhanVien.sln**: Tệp giải pháp mở dự án bằng Visual Studio.
-3. Phần kết luận
+4. Phần kết luận
 
 # Phần 2: Hướng dẫn chạy và ảnh giao diện
 
