@@ -17,18 +17,30 @@
 2. Phần cấu trúc thư mục và tệp mã nguồn:
    Mô tả các thư mục và tệp chính
 **BLL**: Xử lý nghiệp vụ, quản lý dữ liệu mẫu và tính lương.
+
 **DA**L: Đọc, ghi và lưu trữ dữ liệu XML.
+
 **DTO**: Định nghĩa 6 lớp dữ liệu: Phòng ban, Chức vụ, Nhân viên, Chấm công, Thưởng phạt và Kết quả lương.
+
 **GUI**: Xây dựng giao diện và điều hướng chương trình.
+
 **NhanVienModule.cs**: Quản lý nhân viên.
+
 **ToChucChamCongModule.cs**: Quản lý phòng ban, chức vụ và chấm công.
+
 **LuongBaoCaoModule.cs**: Tính lương và báo cáo.
+
 **Data**: Lưu trữ dữ liệu hệ thống bằng tệp XML.
+
 **Program.cs**: Điểm khởi chạy chương trình.
+
 **App.config**: Cấu hình ứng dụng.
+
 **QuanLyNhanVien.csproj**: Cấu hình dự án và thư viện sử dụng.
+
 **QuanLyNhanVien.sln**: Tệp giải pháp mở dự án bằng Visual Studio.
-4. Phần kết luận
+
+3. Phần kết luận
 
 # Phần 2: Hướng dẫn chạy và ảnh giao diện
 
