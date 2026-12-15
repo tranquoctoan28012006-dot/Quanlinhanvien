@@ -16,7 +16,9 @@
    - Nhóm **Lương & Báo cáo**: Bảng lương, Thưởng / Phạt, Thống kê tổng quan (Do **Phạm Anh Tiến** làm).
 
 2. Phần cấu trúc thư mục và tệp mã nguồn:
+
    Mô tả các thư mục và tệp chính
+   
 **BLL**: Xử lý nghiệp vụ, quản lý dữ liệu mẫu và tính lương.
 
 **DA**L: Đọc, ghi và lưu trữ dữ liệu XML.
