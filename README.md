@@ -17,7 +17,7 @@
 
 2. Phần cấu trúc thư mục và tệp mã nguồn:
 
-   Mô tả các thư mục và tệp chính
+   Mô tả các thư mục và tệp chính:
    
 **BLL**: Xử lý nghiệp vụ, quản lý dữ liệu mẫu và tính lương.
 
